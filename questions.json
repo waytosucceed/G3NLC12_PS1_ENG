@@ -1,0 +1,233 @@
+{
+  "heading": "Diphthongs ee and ea",
+  "topics": [
+    {
+      "heading": "Diphthongs ee and ea",
+      "questions": [
+        {
+    "questionNo": 1,
+    "question": "Hear the word and identify the correct diphthong used<br>",
+    "questionSound": "./assests/sounds/sneak.mp3",
+    "options": [
+      { "text": "ee", "sound": "" },
+      { "text": "ea", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Fill in the blank to complete the word:<br> STR_M",
+    "questionSound": "",
+    "options": [
+      { "text": "ee", "sound": "" },
+      { "text": "ea", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Hear the word and identify the correct diphthong used<br>",
+    "questionSound": "./assests/sounds/beetle.mp3",
+    "options": [
+      { "text": "ee", "sound": "" },
+      { "text": "ea", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Fill in the blank to complete the word:<br> CL_N",
+    "questionSound": "",
+    "options": [
+      { "text": "ee", "sound": "" },
+      { "text": "ea", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Hear the word and identify the correct diphthong used<br>",
+    "questionSound": "./assests/sounds/bread.mp3",
+    "options": [
+      { "text": "ee", "sound": "" },
+      { "text": "ea", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "Fill in the blank to complete the word:<br> S_WATER",
+    "questionSound": "",
+    "options": [
+      { "text": "ee", "sound": "" },
+      { "text": "ea", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Hear the word and identify the correct diphthong used<br>",
+    "questionSound": "./assests/sounds/steady.mp3",
+    "options": [
+      { "text": "ee", "sound": "" },
+      { "text": "ea", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Fill in the blank to complete the word:<br> FR_",
+    "questionSound": "",
+    "options": [
+      { "text": "ee", "sound": "" },
+      { "text": "ea", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "Hear the word and identify the correct diphthong used<br>",
+    "questionSound": "./assests/sounds/seal.mp3",
+    "options": [
+      { "text": "ee", "sound": "" },
+      { "text": "ea", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "Hear the word and identify the correct diphthong used<br>",
+    "questionSound": "./assests/sounds/deaf.mp3",
+    "options": [
+      { "text": "ee", "sound": "" },
+      { "text": "ea", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "Fill in the blank to complete the word:<br> T_M",
+    "questionSound": "",
+    "options": [
+      { "text": "ee", "sound": "" },
+      { "text": "ea", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "Hear the word and identify the correct diphthong used<br>",
+    "questionSound": "./assests/sounds/scream.mp3",
+    "options": [
+      { "text": "ee", "sound": "" },
+      { "text": "ea", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "Hear the word and identify the correct diphthong used<br>",
+    "questionSound": "./assests/sounds/greet.mp3",
+    "options": [
+      { "text": "ee", "sound": "" },
+      { "text": "ea", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Fill in the blank to complete the word:<br> SP_CH",
+    "questionSound": "",
+    "options": [
+      { "text": "ee", "sound": "" },
+      { "text": "ea", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "Fill in the blank to complete the word:<br> F_L",
+    "questionSound": "",
+    "options": [
+      { "text": "ee", "sound": "" },
+      { "text": "ea", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "Hear the word and identify the correct diphthong used<br>",
+    "questionSound": "./assests/sounds/healing.mp3",
+    "options": [
+      { "text": "ee", "sound": "" },
+      { "text": "ea", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "Fill in the blank to complete the word:<br> DR_M",
+    "questionSound": "",
+    "options": [
+      { "text": "ee", "sound": "" },
+      { "text": "ea", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "Hear the word and identify the correct diphthong used<br>",
+    "questionSound": "./assests/sounds/reach.mp3",
+    "options": [
+      { "text": "ee", "sound": "" },
+      { "text": "ea", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "Fill in the blank to complete the word:<br> SL_P",
+    "questionSound": "",
+    "options": [
+      { "text": "ee", "sound": "" },
+      { "text": "ea", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "Hear the word and identify the correct diphthong used<br>",
+    "questionSound": "./assests/sounds/meant.mp3",
+    "options": [
+      { "text": "ee", "sound": "" },
+      { "text": "ea", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 21,
+    "question": "What does the word <i>gleam</i> mean?",
+    "questionSound": "",
+    "options": [
+      { "text": "To make a loud noise", "sound": "" },
+      { "text": "To shine softly or faintly", "sound": "" },
+      { "text": "To run very fast", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "What is a <i>creek</i>?",
+    "questionSound": "",
+    "options": [
+      { "text": "A type of mountain", "sound": "" },
+      { "text": "A small stream of water", "sound": "" },
+      { "text": "A deep ocean", "sound": "" }
+    ],
+    "answer": 1
+  }
+      ]
+
+    }
+  ]
+}
